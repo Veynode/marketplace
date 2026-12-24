@@ -1,0 +1,8 @@
+{
+  // veynode.com/marketplace/: beside the website's veynode.com/*, as the more specific route wins.
+  "name": "veynode-marketplace",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "veynode.com/marketplace/*", "zone_name": "veynode.com" }],
+  "workers_dev": false,
+  "assets": { "directory": "public", "base_path": "/marketplace" },
+}

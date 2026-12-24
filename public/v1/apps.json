@@ -1,0 +1,89 @@
+{
+  "apps": [
+    {
+      "id": "ios-simulator",
+      "name": "iOS Simulator",
+      "by": "Veynode",
+      "what": "The simulators of Xcode",
+      "website": "https://github.com/Veynode/ios-simulator-mcp-app",
+      "license": "MIT",
+      "needs": "A Mac with Xcode, Node.js 22",
+      "icon": "icons/ios.svg",
+      "picture": "pictures/ios.webp",
+      "npm": "@veynode/ios-simulator-mcp-app"
+    },
+    {
+      "id": "android-simulator",
+      "name": "Android Simulator",
+      "by": "Veynode",
+      "what": "Emulators and connected phones",
+      "website": "https://github.com/Veynode/android-simulator-mcp-app",
+      "license": "MIT",
+      "needs": "Android's SDK, Node.js 22",
+      "icon": "icons/android.svg",
+      "picture": "pictures/android.webp",
+      "npm": "@veynode/android-simulator-mcp-app"
+    },
+    {
+      "id": "pdf",
+      "name": "PDF",
+      "by": "Model Context Protocol",
+      "what": "Read, fill in and sign PDF files",
+      "website": "https://github.com/modelcontextprotocol/ext-apps/tree/main/examples/pdf-server",
+      "license": "MIT",
+      "needs": "Node.js 20",
+      "npm": "@modelcontextprotocol/server-pdf",
+      "args": [
+        "--stdio",
+        "/"
+      ]
+    },
+    {
+      "id": "sketchy",
+      "name": "Sketchy",
+      "by": "ddkbs",
+      "what": "Drawings that explain, step by step",
+      "website": "https://github.com/ddkbs/sketchy",
+      "license": "MIT",
+      "needs": "Node.js 20",
+      "npm": "@ddkbs/sketchy"
+    },
+    {
+      "id": "music-studio",
+      "name": "Music Studio",
+      "by": "linxule",
+      "what": "Sheet music and live coding",
+      "website": "https://github.com/linxule/mcp-music-studio",
+      "license": "AGPL-3.0",
+      "icon": "icons/music-studio.png",
+      "url": "https://music-studio.linxule.com/mcp"
+    },
+    {
+      "id": "drawio",
+      "name": "draw.io",
+      "by": "draw.io",
+      "what": "Diagrams",
+      "website": "https://www.drawio.com",
+      "icon": "icons/drawio.png",
+      "url": "https://mcp.draw.io/mcp"
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "by": "Excalidraw",
+      "what": "Sketches that look drawn by hand",
+      "website": "https://excalidraw.com",
+      "icon": "icons/excalidraw.png",
+      "url": "https://mcp.excalidraw.com/mcp"
+    },
+    {
+      "id": "tldraw",
+      "name": "tldraw",
+      "by": "tldraw",
+      "what": "A whiteboard",
+      "website": "https://www.tldraw.com",
+      "icon": "icons/tldraw.png",
+      "url": "https://tldraw-mcp-app.tldraw.workers.dev/mcp"
+    }
+  ]
+}
