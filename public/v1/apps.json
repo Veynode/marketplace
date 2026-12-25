@@ -165,5 +165,8 @@
       "icon": "icons/rv-chess.svg",
       "url": "https://rvchess.com/api/chess-mcp"
     }
-  ]
+  ],
+  "systems": {
+    "ios-simulator": ["mac"]
+  }
 }

@@ -27,7 +27,12 @@ const rules: Record<string, Rule> = {
   url: { is: https, optional: true },
 };
 
-const { apps } = (await Bun.file(join(root, "apps.json")).json()) as { apps: Record<string, unknown>[] };
+const SYSTEMS = ["mac", "linux", "windows"];
+
+const { apps, systems = {} } = (await Bun.file(join(root, "apps.json")).json()) as {
+  apps: Record<string, unknown>[];
+  systems?: Record<string, unknown>;
+};
 const wrong: string[] = [];
 for (const app of apps) {
   const at = String(app.id ?? app.name);
@@ -40,6 +45,11 @@ for (const app of apps) {
 for (const name of ["id", "name", "npm", "url"]) {
   const all = apps.flatMap((app) => (app[name] === undefined ? [] : [String(app[name]).toLowerCase()]));
   for (const one of new Set(all.filter((value, i) => all.indexOf(value) !== i))) wrong.push(`${name} ${one} is there twice`);
+}
+for (const [id, on] of Object.entries(systems)) {
+  if (!apps.some((app) => app.id === id)) wrong.push(`systems: there is no App ${id}`);
+  if (!Array.isArray(on) || on.length === 0 || !on.every((one) => SYSTEMS.includes(one)))
+    wrong.push(`systems: ${id} has one or more of ${SYSTEMS.join(", ")}`);
 }
 console.log(wrong.length > 0 ? wrong.join("\n") : `${apps.length} Apps, all well`);
 process.exit(wrong.length > 0 ? 1 : 0);
