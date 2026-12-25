@@ -25,6 +25,16 @@
       "npm": "@veynode/android-simulator-mcp-app"
     },
     {
+      "id": "agentic-diff",
+      "name": "Agentic Diff",
+      "by": "jakethorn",
+      "what": "What an agent changed, and why",
+      "website": "https://github.com/jakethorn/AgenticDiff",
+      "license": "MIT",
+      "needs": "Node.js 20, Git",
+      "npm": "@jakethorn/agentic-diff"
+    },
+    {
       "id": "pdf",
       "name": "PDF",
       "by": "Model Context Protocol",
@@ -84,6 +94,76 @@
       "website": "https://www.tldraw.com",
       "icon": "icons/tldraw.png",
       "url": "https://tldraw-mcp-app.tldraw.workers.dev/mcp"
+    },
+    {
+      "id": "atomicviz",
+      "name": "AtomicViz",
+      "by": "AtomicViz",
+      "what": "Diagrams you can fold and regroup",
+      "website": "https://atomicviz.com",
+      "url": "https://atomicviz.com/mcp"
+    },
+    {
+      "id": "system-monitor",
+      "name": "System Monitor",
+      "by": "Model Context Protocol",
+      "what": "Processor and memory, live",
+      "website": "https://github.com/modelcontextprotocol/ext-apps/tree/main/examples/system-monitor-server",
+      "license": "MIT",
+      "needs": "Node.js 20",
+      "npm": "@modelcontextprotocol/server-system-monitor",
+      "args": [
+        "--stdio"
+      ]
+    },
+    {
+      "id": "cad-studio",
+      "name": "CAD Studio",
+      "by": "FLUJO",
+      "what": "Parts in 3D, to print or export",
+      "website": "https://github.com/flujo-app/mcp-cad-studio",
+      "license": "MIT",
+      "needs": "Node.js 22",
+      "npm": "mcp-cad-studio",
+      "args": [
+        "--stdio"
+      ]
+    },
+    {
+      "id": "font-maker",
+      "name": "Font Maker",
+      "by": "Font Maker",
+      "what": "Fonts of your own, also from pixels",
+      "website": "https://font-maker.app",
+      "icon": "icons/font-maker.svg",
+      "url": "https://font-maker.app/api/mcp"
+    },
+    {
+      "id": "runmap",
+      "name": "Runmap",
+      "by": "Runmap",
+      "what": "Running routes on a map",
+      "website": "https://runmap.app",
+      "icon": "icons/runmap.svg",
+      "url": "https://runmap.app/mcp"
+    },
+    {
+      "id": "worldrewind",
+      "name": "WorldRewind",
+      "by": "WorldRewind",
+      "what": "A globe of history, year by year",
+      "website": "https://worldrewind.com",
+      "icon": "icons/worldrewind.svg",
+      "url": "https://worldrewind.com/mcp"
+    },
+    {
+      "id": "rv-chess",
+      "name": "RV Chess",
+      "by": "RV Chess",
+      "what": "Chess games and openings, explained",
+      "website": "https://rvchess.com",
+      "icon": "icons/rv-chess.svg",
+      "url": "https://rvchess.com/api/chess-mcp"
     }
   ]
 }

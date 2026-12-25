@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RV Chess">
+  <rect width="64" height="64" rx="14" fill="#191715"/>
+  <g fill="#a9cc72" stroke="#1c2113" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M18 12h7v7h4v-7h6v7h4v-7h7l-3 25H21Z"/>
+    <path d="M21 37h22l3 5H18Z"/>
+    <path d="M20 44h24l3 6H17Z"/>
+    <path d="M16 50h32l3 5H13Z"/>
+  </g>
+  <path d="M25 22 38 34" stroke="#1c2113" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#35c9d4" stroke="#1c2113" stroke-width="2">
+    <path d="m47 15 4 1-2 12-4-1Z"/>
+    <circle cx="47" cy="32" r="2.5"/>
+    <path d="m56 17 4 1-2 12-4-1Z"/>
+    <circle cx="56" cy="33" r="2.5"/>
+  </g>
+</svg>
