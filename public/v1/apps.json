@@ -25,6 +25,18 @@
       "npm": "@veynode/android-simulator-mcp-app"
     },
     {
+      "id": "utm",
+      "name": "UTM",
+      "by": "Veynode",
+      "what": "Virtual machines on your Mac",
+      "website": "https://github.com/Veynode/utm-mcp",
+      "license": "MIT",
+      "needs": "A Mac with UTM and utm-mcp, Node.js 22",
+      "icon": "icons/utm.svg",
+      "picture": "pictures/utm.webp",
+      "npm": "@veynode/utm-mcp"
+    },
+    {
       "id": "agentic-diff",
       "name": "Agentic Diff",
       "by": "jakethorn",
@@ -167,6 +179,7 @@
     }
   ],
   "systems": {
-    "ios-simulator": ["mac"]
+    "ios-simulator": ["mac"],
+    "utm": ["mac"]
   }
 }
