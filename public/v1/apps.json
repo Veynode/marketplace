@@ -44,6 +44,7 @@
       "website": "https://github.com/jakethorn/AgenticDiff",
       "license": "MIT",
       "needs": "Node.js 20, Git",
+      "picture": "pictures/agentic-diff.webp",
       "npm": "@jakethorn/agentic-diff"
     },
     {
@@ -54,6 +55,7 @@
       "website": "https://github.com/modelcontextprotocol/ext-apps/tree/main/examples/pdf-server",
       "license": "MIT",
       "needs": "Node.js 20",
+      "picture": "pictures/pdf.webp",
       "npm": "@modelcontextprotocol/server-pdf",
       "args": [
         "--stdio",
@@ -68,6 +70,7 @@
       "website": "https://github.com/ddkbs/sketchy",
       "license": "MIT",
       "needs": "Node.js 20",
+      "picture": "pictures/sketchy.webp",
       "npm": "@ddkbs/sketchy"
     },
     {
@@ -78,6 +81,7 @@
       "website": "https://github.com/linxule/mcp-music-studio",
       "license": "AGPL-3.0",
       "icon": "icons/music-studio.png",
+      "picture": "pictures/music-studio.webp",
       "url": "https://music-studio.linxule.com/mcp"
     },
     {
@@ -87,6 +91,7 @@
       "what": "Diagrams",
       "website": "https://www.drawio.com",
       "icon": "icons/drawio.png",
+      "picture": "pictures/drawio.webp",
       "url": "https://mcp.draw.io/mcp"
     },
     {
@@ -96,6 +101,7 @@
       "what": "Sketches that look drawn by hand",
       "website": "https://excalidraw.com",
       "icon": "icons/excalidraw.png",
+      "picture": "pictures/excalidraw.webp",
       "url": "https://mcp.excalidraw.com/mcp"
     },
     {
@@ -113,6 +119,7 @@
       "by": "AtomicViz",
       "what": "Diagrams you can fold and regroup",
       "website": "https://atomicviz.com",
+      "picture": "pictures/atomicviz.webp",
       "url": "https://atomicviz.com/mcp"
     },
     {
@@ -123,6 +130,7 @@
       "website": "https://github.com/modelcontextprotocol/ext-apps/tree/main/examples/system-monitor-server",
       "license": "MIT",
       "needs": "Node.js 20",
+      "picture": "pictures/system-monitor.webp",
       "npm": "@modelcontextprotocol/server-system-monitor",
       "args": [
         "--stdio"
@@ -136,6 +144,7 @@
       "website": "https://github.com/flujo-app/mcp-cad-studio",
       "license": "MIT",
       "needs": "Node.js 22",
+      "picture": "pictures/cad-studio.webp",
       "npm": "mcp-cad-studio",
       "args": [
         "--stdio"
@@ -148,6 +157,7 @@
       "what": "Fonts of your own, also from pixels",
       "website": "https://font-maker.app",
       "icon": "icons/font-maker.svg",
+      "picture": "pictures/font-maker.webp",
       "url": "https://font-maker.app/api/mcp"
     },
     {
@@ -157,6 +167,7 @@
       "what": "Running routes on a map",
       "website": "https://runmap.app",
       "icon": "icons/runmap.svg",
+      "picture": "pictures/runmap.webp",
       "url": "https://runmap.app/mcp"
     },
     {
@@ -166,6 +177,7 @@
       "what": "A globe of history, year by year",
       "website": "https://worldrewind.com",
       "icon": "icons/worldrewind.svg",
+      "picture": "pictures/worldrewind.webp",
       "url": "https://worldrewind.com/mcp"
     },
     {
@@ -175,6 +187,7 @@
       "what": "Chess games and openings, explained",
       "website": "https://rvchess.com",
       "icon": "icons/rv-chess.svg",
+      "picture": "pictures/rv-chess.webp",
       "url": "https://rvchess.com/api/chess-mcp"
     }
   ],
