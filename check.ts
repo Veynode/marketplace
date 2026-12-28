@@ -29,9 +29,10 @@ const rules: Record<string, Rule> = {
 
 const SYSTEMS = ["mac", "linux", "windows"];
 
-const { apps, systems = {} } = (await Bun.file(join(root, "apps.json")).json()) as {
+const { apps, systems = {}, when = {} } = (await Bun.file(join(root, "apps.json")).json()) as {
   apps: Record<string, unknown>[];
   systems?: Record<string, unknown>;
+  when?: Record<string, unknown>;
 };
 const wrong: string[] = [];
 for (const app of apps) {
@@ -50,6 +51,10 @@ for (const [id, on] of Object.entries(systems)) {
   if (!apps.some((app) => app.id === id)) wrong.push(`systems: there is no App ${id}`);
   if (!Array.isArray(on) || on.length === 0 || !on.every((one) => SYSTEMS.includes(one)))
     wrong.push(`systems: ${id} has one or more of ${SYSTEMS.join(", ")}`);
+}
+for (const [id, fit] of Object.entries(when)) {
+  if (!apps.some((app) => app.id === id)) wrong.push(`when: there is no App ${id}`);
+  if (!text(fit) || String(fit).length > 200) wrong.push(`when: ${id} has up to 200 characters`);
 }
 console.log(wrong.length > 0 ? wrong.join("\n") : `${apps.length} Apps, all well`);
 process.exit(wrong.length > 0 ? 1 : 0);

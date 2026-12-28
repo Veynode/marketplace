@@ -105,15 +105,6 @@
       "url": "https://mcp.excalidraw.com/mcp"
     },
     {
-      "id": "tldraw",
-      "name": "tldraw",
-      "by": "tldraw",
-      "what": "A whiteboard",
-      "website": "https://www.tldraw.com",
-      "icon": "icons/tldraw.png",
-      "url": "https://tldraw-mcp-app.tldraw.workers.dev/mcp"
-    },
-    {
       "id": "atomicviz",
       "name": "AtomicViz",
       "by": "AtomicViz",
@@ -194,5 +185,23 @@
   "systems": {
     "ios-simulator": ["mac"],
     "utm": ["mac"]
+  },
+  "when": {
+    "ios-simulator": "Seeing and trying an iPhone or iPad app that was built or changed here",
+    "android-simulator": "Seeing and trying an Android app that was built or changed here",
+    "utm": "Trying something in a virtual machine with Windows, Linux or macOS",
+    "agentic-diff": "Going through a large change of code in many files, with the reason for each",
+    "pdf": "Filling in, signing or reading through a PDF file",
+    "sketchy": "Explaining an idea step by step with a drawing",
+    "music-studio": "Writing a tune, sheet music or live-coded music",
+    "drawio": "A flowchart, architecture or network diagram that the person goes on editing",
+    "excalidraw": "A quick sketch of a system or an idea, drawn as by hand",
+    "atomicviz": "A large diagram whose parts are to be folded and regrouped",
+    "system-monitor": "Finding out why this computer is slow, or what takes its processor and memory",
+    "cad-studio": "Designing a part in 3D, to print or export",
+    "font-maker": "Making a font",
+    "runmap": "Planning a running route",
+    "worldrewind": "Showing what happened where in history",
+    "rv-chess": "Going through a chess game or an opening"
   }
 }
